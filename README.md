@@ -2,7 +2,7 @@
 #### Software Engineer @ Databricks.
 
 Building distributed metadata infrastructure for Delta Lake and Apache Iceberg,
--- Delta Uniform
+- Delta Uniform
 - Iceberg REST Catalog Service
 - Contributor to delta-io/delta
 
