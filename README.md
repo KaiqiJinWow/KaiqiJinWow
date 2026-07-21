@@ -1,17 +1,28 @@
-### Hi there 👋
+### Hi, I'm Kaiqi 👋
 
-<!--
-**KaiqiJinWow/KaiqiJinWow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer at Databricks working on distributed systems and large-scale data infrastructure.
 
-Here are some ideas to get you started:
+### Currently
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building Delta Lake and Apache Iceberg metadata infrastructure
 
+- Contributor to [delta-io/delta](https://github.com/delta-io/delta)
+
+### Interests
+
+- Distributed Systems
+
+- Storage & Metadata Services
+
+- AI Infrastructure
+
+- Robotics Infrastructure
+
+- Large-Scale Backend Systems
+
+### Previously
+
+- Baidu
+
+
+Feel free to connect on LinkedIn or reach out if you'd like to chat about distributed systems, open table formats, or AI infrastructure.
