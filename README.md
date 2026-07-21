@@ -1,28 +1,11 @@
 ### Hi, I'm Kaiqi 👋
+#### Software Engineer @ Databricks.
 
-Software Engineer at Databricks working on distributed systems and large-scale data infrastructure.
+Building distributed metadata infrastructure for Delta Lake and Apache Iceberg,
+-- Delta Uniform
+- Iceberg REST Catalog Service
+- Contributor to delta-io/delta
 
-### Currently
+I enjoy building reliable systems at scale.
 
-- Building Delta Lake and Apache Iceberg metadata infrastructure
-
-- Contributor to [delta-io/delta](https://github.com/delta-io/delta)
-
-### Interests
-
-- Distributed Systems
-
-- Storage & Metadata Services
-
-- AI Infrastructure
-
-- Robotics Infrastructure
-
-- Large-Scale Backend Systems
-
-### Previously
-
-- Baidu
-
-
-Feel free to connect on LinkedIn or reach out if you'd like to chat about distributed systems, open table formats, or AI infrastructure.
+📫 Email: jinkaiqijason@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/kaiqijin)
