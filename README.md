@@ -8,4 +8,4 @@ Building distributed metadata infrastructure for Delta Lake and Apache Iceberg,
 
 I enjoy building reliable systems at scale.
 
-📫 Email: jinkaiqijason@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/kaiqijin)
+📫 Email: jinkaiqijason@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/kaiqi-jin)
